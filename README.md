@@ -22,7 +22,7 @@ L'objectif est de protéger les communications critiques, d'anticiper les conges
 Les expérimentations ont été réalisées sous Mininet.
 
 ## Architecture réseau
-
+![Topologie du réseau IoT](images/topologie-3d.png)
 Le bâtiment simulé comprend :
 
 - Une alarme connectée
