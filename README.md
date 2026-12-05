@@ -90,18 +90,7 @@ Cette approche permet d'étudier un compromis entre la protection des services c
 - scikit-learn / Random Forest
 - Pandas et outils d'analyse des résultats
 
-## Organisation du dépôt
 
-```text
-QoS-IOT/
-├── iot/          # Applications des objets connectés
-├── mininet/      # Topologie et scénarios réseau
-├── qos/          # Configuration de la QoS
-├── ml/           # Collecte, entraînement et prédiction IA
-└── README.md
-```
-
-Le contrôleur de résilience et les données nécessaires à la reproduction complète de tous les résultats doivent être ajoutés séparément s'ils ne figurent pas encore dans le dépôt.
 
 ## Installation
 
