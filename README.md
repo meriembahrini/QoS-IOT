@@ -23,6 +23,7 @@ Les expérimentations ont été réalisées sous Mininet.
 
 ## Architecture réseau
 ![Topologie du réseau IoT](images/topologie-3d.png)
+
 Le bâtiment simulé comprend :
 
 - Une alarme connectée
